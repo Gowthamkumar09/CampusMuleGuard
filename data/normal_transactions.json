@@ -1,0 +1,42 @@
+[
+  {
+    "account": "student-normal",
+    "counterparty": "parent",
+    "direction": "IN",
+    "amount": 8000,
+    "timestamp": "2026-12-21T04:30:00Z",
+    "balance_after": 9200
+  },
+  {
+    "account": "student-normal",
+    "counterparty": "canteen",
+    "direction": "OUT",
+    "amount": 180,
+    "timestamp": "2026-12-21T05:30:00Z",
+    "balance_after": 9020
+  },
+  {
+    "account": "student-normal",
+    "counterparty": "bookstore",
+    "direction": "OUT",
+    "amount": 649,
+    "timestamp": "2026-12-21T06:30:00Z",
+    "balance_after": 8371
+  },
+  {
+    "account": "student-normal",
+    "counterparty": "friend",
+    "direction": "IN",
+    "amount": 500,
+    "timestamp": "2026-12-21T07:00:00Z",
+    "balance_after": 8871
+  },
+  {
+    "account": "student-normal",
+    "counterparty": "bus-pass",
+    "direction": "OUT",
+    "amount": 450,
+    "timestamp": "2026-12-21T08:30:00Z",
+    "balance_after": 8421
+  }
+]

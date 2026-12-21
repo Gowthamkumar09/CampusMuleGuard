@@ -1,0 +1,378 @@
+[
+  {
+    "account": "student-mule",
+    "counterparty": "sender-0",
+    "direction": "IN",
+    "amount": 5000,
+    "timestamp": "2026-12-21T20:30:00Z",
+    "balance_after": 5400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "sender-1",
+    "direction": "IN",
+    "amount": 5000,
+    "timestamp": "2026-12-21T20:32:00Z",
+    "balance_after": 10400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "sender-2",
+    "direction": "IN",
+    "amount": 5000,
+    "timestamp": "2026-12-21T20:34:00Z",
+    "balance_after": 15400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "sender-3",
+    "direction": "IN",
+    "amount": 5000,
+    "timestamp": "2026-12-21T20:36:00Z",
+    "balance_after": 20400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "sender-4",
+    "direction": "IN",
+    "amount": 5000,
+    "timestamp": "2026-12-21T20:38:00Z",
+    "balance_after": 25400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "sender-5",
+    "direction": "IN",
+    "amount": 5000,
+    "timestamp": "2026-12-21T20:40:00Z",
+    "balance_after": 30400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "sender-6",
+    "direction": "IN",
+    "amount": 5000,
+    "timestamp": "2026-12-21T20:42:00Z",
+    "balance_after": 35400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "sender-7",
+    "direction": "IN",
+    "amount": 5000,
+    "timestamp": "2026-12-21T20:44:00Z",
+    "balance_after": 40400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "sender-8",
+    "direction": "IN",
+    "amount": 5000,
+    "timestamp": "2026-12-21T20:46:00Z",
+    "balance_after": 45400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "sender-9",
+    "direction": "IN",
+    "amount": 5000,
+    "timestamp": "2026-12-21T20:48:00Z",
+    "balance_after": 50400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "sender-10",
+    "direction": "IN",
+    "amount": 5000,
+    "timestamp": "2026-12-21T20:50:00Z",
+    "balance_after": 55400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "sender-11",
+    "direction": "IN",
+    "amount": 5000,
+    "timestamp": "2026-12-21T20:52:00Z",
+    "balance_after": 60400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "sender-12",
+    "direction": "IN",
+    "amount": 5000,
+    "timestamp": "2026-12-21T20:54:00Z",
+    "balance_after": 65400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "sender-13",
+    "direction": "IN",
+    "amount": 5000,
+    "timestamp": "2026-12-21T20:56:00Z",
+    "balance_after": 70400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "sender-14",
+    "direction": "IN",
+    "amount": 5000,
+    "timestamp": "2026-12-21T20:58:00Z",
+    "balance_after": 75400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "sender-15",
+    "direction": "IN",
+    "amount": 5000,
+    "timestamp": "2026-12-21T21:00:00Z",
+    "balance_after": 80400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "sender-16",
+    "direction": "IN",
+    "amount": 5000,
+    "timestamp": "2026-12-21T21:02:00Z",
+    "balance_after": 85400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "sender-17",
+    "direction": "IN",
+    "amount": 5000,
+    "timestamp": "2026-12-21T21:04:00Z",
+    "balance_after": 90400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "sender-18",
+    "direction": "IN",
+    "amount": 5000,
+    "timestamp": "2026-12-21T21:06:00Z",
+    "balance_after": 95400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "sender-19",
+    "direction": "IN",
+    "amount": 5000,
+    "timestamp": "2026-12-21T21:08:00Z",
+    "balance_after": 100400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "sender-0",
+    "direction": "IN",
+    "amount": 5000,
+    "timestamp": "2026-12-21T21:10:00Z",
+    "balance_after": 105400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "sender-1",
+    "direction": "IN",
+    "amount": 5000,
+    "timestamp": "2026-12-21T21:12:00Z",
+    "balance_after": 110400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "sender-2",
+    "direction": "IN",
+    "amount": 5000,
+    "timestamp": "2026-12-21T21:14:00Z",
+    "balance_after": 115400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "sender-3",
+    "direction": "IN",
+    "amount": 5000,
+    "timestamp": "2026-12-21T21:16:00Z",
+    "balance_after": 120400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "collector",
+    "direction": "OUT",
+    "amount": 5000,
+    "timestamp": "2026-12-21T21:20:00Z",
+    "balance_after": 115400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "collector",
+    "direction": "OUT",
+    "amount": 5000,
+    "timestamp": "2026-12-21T21:21:00Z",
+    "balance_after": 110400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "collector",
+    "direction": "OUT",
+    "amount": 5000,
+    "timestamp": "2026-12-21T21:22:00Z",
+    "balance_after": 105400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "collector",
+    "direction": "OUT",
+    "amount": 5000,
+    "timestamp": "2026-12-21T21:23:00Z",
+    "balance_after": 100400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "collector",
+    "direction": "OUT",
+    "amount": 5000,
+    "timestamp": "2026-12-21T21:24:00Z",
+    "balance_after": 95400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "collector",
+    "direction": "OUT",
+    "amount": 5000,
+    "timestamp": "2026-12-21T21:25:00Z",
+    "balance_after": 90400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "collector",
+    "direction": "OUT",
+    "amount": 5000,
+    "timestamp": "2026-12-21T21:26:00Z",
+    "balance_after": 85400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "collector",
+    "direction": "OUT",
+    "amount": 5000,
+    "timestamp": "2026-12-21T21:27:00Z",
+    "balance_after": 80400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "collector",
+    "direction": "OUT",
+    "amount": 5000,
+    "timestamp": "2026-12-21T21:28:00Z",
+    "balance_after": 75400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "collector",
+    "direction": "OUT",
+    "amount": 5000,
+    "timestamp": "2026-12-21T21:29:00Z",
+    "balance_after": 70400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "collector",
+    "direction": "OUT",
+    "amount": 5000,
+    "timestamp": "2026-12-21T21:30:00Z",
+    "balance_after": 65400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "collector",
+    "direction": "OUT",
+    "amount": 5000,
+    "timestamp": "2026-12-21T21:31:00Z",
+    "balance_after": 60400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "collector",
+    "direction": "OUT",
+    "amount": 5000,
+    "timestamp": "2026-12-21T21:32:00Z",
+    "balance_after": 55400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "collector",
+    "direction": "OUT",
+    "amount": 5000,
+    "timestamp": "2026-12-21T21:33:00Z",
+    "balance_after": 50400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "collector",
+    "direction": "OUT",
+    "amount": 5000,
+    "timestamp": "2026-12-21T21:34:00Z",
+    "balance_after": 45400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "collector",
+    "direction": "OUT",
+    "amount": 5000,
+    "timestamp": "2026-12-21T21:35:00Z",
+    "balance_after": 40400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "collector",
+    "direction": "OUT",
+    "amount": 5000,
+    "timestamp": "2026-12-21T21:36:00Z",
+    "balance_after": 35400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "collector",
+    "direction": "OUT",
+    "amount": 5000,
+    "timestamp": "2026-12-21T21:37:00Z",
+    "balance_after": 30400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "collector",
+    "direction": "OUT",
+    "amount": 5000,
+    "timestamp": "2026-12-21T21:38:00Z",
+    "balance_after": 25400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "collector",
+    "direction": "OUT",
+    "amount": 5000,
+    "timestamp": "2026-12-21T21:39:00Z",
+    "balance_after": 20400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "collector",
+    "direction": "OUT",
+    "amount": 5000,
+    "timestamp": "2026-12-21T21:40:00Z",
+    "balance_after": 15400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "collector",
+    "direction": "OUT",
+    "amount": 5000,
+    "timestamp": "2026-12-21T21:41:00Z",
+    "balance_after": 10400
+  },
+  {
+    "account": "student-mule",
+    "counterparty": "collector",
+    "direction": "OUT",
+    "amount": 5000,
+    "timestamp": "2026-12-21T21:42:00Z",
+    "balance_after": 5400
+  }
+]

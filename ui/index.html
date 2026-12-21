@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CampusMuleGuard — Mule Account Detection</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<header><h1>🛡️ CampusMuleGuard</h1><p>Multi-agent mule-account detection. Synthetic demo data only — no real accounts.</p></header>
+<main>
+  <section class="controls">
+    <button id="btn-normal">▶ Normal student</button>
+    <button id="btn-mule" class="danger">▶ Mule pattern</button>
+  </section>
+  <section class="grid">
+    <div class="card score"><h2>Risk score</h2><div id="score">—</div><div id="level">Pick a scenario</div>
+      <div class="bar"><div id="bar-fill"></div></div>
+      <p class="note">70+ RED · 40-69 YELLOW · &lt;40 GREEN. Human/bank decides — never auto-block.</p></div>
+    <div class="card"><h2>Agents</h2><ul>
+      <li><b>Watcher</b> — velocity bursts</li><li><b>Pattern</b> — splits, pass-through</li>
+      <li><b>Graph</b> — sender fan-in</li><li><b>Risk</b> — dormancy, balance</li>
+      <li><b>Reporter</b> — evidence pack</li></ul></div>
+    <div class="card wide"><h2>Signals &amp; evidence</h2><ul id="signals"><li>No run yet.</li></ul></div>
+    <div class="card wide"><h2>Transaction timeline</h2><canvas id="chart" width="900" height="220"></canvas></div>
+  </section>
+  <section class="card warn"><h2>⚠️ Renting your bank/UPI account is a crime</h2>
+    <p>Commission money for letting strangers route betting/laundering funds through your account
+    can mean account freeze, police case and jail — even if you "only forwarded" the money.
+    Report offers at <b>cybercrime.gov.in</b> or call <b>1930</b>.</p></section>
+</main>
+<script src="app.js"></script>
+</body></html>
